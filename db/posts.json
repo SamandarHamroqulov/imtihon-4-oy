@@ -1,0 +1,28 @@
+[
+    {
+        "id": 1,
+        "post_title": "The best book in the world",
+        "post_description": "You should read this book",
+        "createdAt": "1/20/2026, 3:36:41 PM"
+    },
+    {
+        "id": 2,
+        "post_title": "The best book in the world",
+        "post_description": "You should read this book",
+        "createdAt": "1/20/2026, 3:38:07 PM"
+    },
+    {
+        "id": 3,
+        "post_title": "The best book in the world",
+        "post_description": "You should read this book",
+        "createdAt": "1/20/2026, 3:39:48 PM",
+        "userID": 2
+    },
+    {
+        "id": 4,
+        "post_title": "sed@gmail.com",
+        "post_desc": "person123",
+        "createdAt": "1/20/2026, 3:44:25 PM",
+        "userID": 3
+    }
+]

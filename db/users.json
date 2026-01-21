@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "firstname": "Samandar",
+        "email": "s4e4@gmail.com",
+        "password": "$2b$10$W1qv0scpgvDvYHZdtEmkYOirCDf7QwFviZe5FUVL4bscva85akWKq",
+        "lastname": "Hamroqulov",
+        "createdAt": "1/20/2026, 2:47:44 PM"
+    },
+    {
+        "id": 2,
+        "firstname": "Samandar",
+        "lastname": "Hamroqulov",
+        "password": "$2b$10$TCK.9vRwWDIK8LGlBUeNWe96PWF3P/0ec3HXFabaAxq/eQB0gxrFC",
+        "email": "s@gmail.com",
+        "createdAt": "1/20/2026, 3:05:05 PM"
+    },
+    {
+        "id": 3,
+        "firstname": "Samandar",
+        "lastname": "Hamroqulov",
+        "password": "$2b$10$.UQtizOzXW3w6227XdK7GOFrUNA7Oet2ixHQouszZj/6HDQDYSf9m",
+        "email": "sed@gmail.com",
+        "createdAt": "1/20/2026, 3:41:21 PM"
+    }
+]
